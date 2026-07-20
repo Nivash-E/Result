@@ -1,0 +1,52 @@
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+}
+
+.login-brand-panel {
+  flex: 1;
+  background: radial-gradient(circle at 30% 20%, var(--navy-800), var(--navy-950));
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 40px;
+  text-align: center;
+}
+.login-brand-mark {
+  width: 64px;
+  height: 64px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.login-brand-panel h1 { font-size: 26px; font-family: var(--font-display); }
+.login-brand-panel p { color: rgba(255,255,255,0.6); }
+
+.login-form-panel {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--bg);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 32px;
+}
+.login-card h2 { font-size: 22px; margin-bottom: 6px; }
+.login-sub { color: var(--ink-600); font-size: 13.5px; margin-bottom: 22px; }
+.login-footnote { text-align: center; font-size: 12.5px; color: var(--ink-400); margin-top: 18px; }
+
+@media (max-width: 760px) {
+  .login-brand-panel { display: none; }
+}
